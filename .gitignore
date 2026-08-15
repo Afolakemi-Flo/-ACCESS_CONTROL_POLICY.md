@@ -1,0 +1,52 @@
+ModeSecure – Information Security Management System (ISMS)
+
+Document: Access Control & Identity Management Policy
+1. Purpose
+This policy defines the rules for granting, reviewing, and revoking access to ModeSecure information systems and data. The goal is to minimise the risk of unauthorised data access, credential stuffing, and data exfiltration by enforcing strict Identity and Access Management (IAM) hygiene across our remote workforce.
+
+2. Scope
+This policy applies to all full-time employees, contractors, and third-party vendors utilising ModeSecure resources, including but not limited to:
+
+• Corporate Google Workspace accounts
+• AWS Cloud environments
+• Source code repositories (GitHub)
+• Internal communications channels (Slack)
+
+3. Core Principles
+ModeSecure enforces two foundational security principles based on the CompTIA Security+ framework:
+Principle of Least Privilege: Users are granted only the minimum level of access necessary to perform their current job duties.
+Separation of Duties: High-risk administrative tasks are split between multiple users to prevent single points of failure or malicious actions.
+
+4. Technical Security Controls
+
+4.1 Password & Credential Hygiene
+All user accounts must use a minimum password length of 14 characters.
+Passwords must contain a mix of uppercase letters, lowercase letters, numbers, and special symbols.
+Employees are strictly prohibited from reusing passwords across different systems.
+The use of a company-approved, centralized password manager is mandatory for generating and storing all credentials.
+
+4.2 Multi-Factor Authentication (MFA)
+MFA is strictly required on all corporate systems containing company or customer data.
+Wherever possible, software-based authenticator apps (e.g., Google Authenticator) or hardware security keys must be used.
+SMS-based MFA is restricted and only permitted as a fallback when no other option is available.
+
+4.3 Remote Access & Network Security
+Employees accessing corporate environments from public, unencrypted Wi-Fi networks must route all traffic through a secure, company-approved Virtual Private Network (VPN) or secure Zero-Trust Network Access (ZTNA) gateway.
+
+5. Lifecycle Management (Joiner, Mover, Leaver)
+
+5.1 Account Provisioning (Joiners)
+Access requests must be submitted by the hiring manager to the Security Lead.
+Accounts are built using standard, pre-approved role-based access templates (e.g., Developer Role, HR Role).
+
+5.2 Account Modifications (Movers)
+When an employee changes roles within the company, their access rights must be audited within 48 hours.
+All legacy access permissions not required for the new role must be permanently revoked.
+
+5.3 Account De-provisioning (Leavers / Offboarding)
+Upon employee termination, all corporate access must be revoked immediately (within a maximum window of 2 hours post-departure).
+Corporate account status must be changed to "Suspended," API keys rotated, and hardware assets logged for return.
+
+6. Compliance Audits & Access Reviews
+The Security Lead will conduct a comprehensive access review quarterly.
+Any accounts found to be inactive for more than 90 days will be automatically disabled.
